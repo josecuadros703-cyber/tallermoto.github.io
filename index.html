@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taller de Mecanica El Mono</title>
+    <meta
+      name="description"
+      content="Taller de mecanica de motos El Mono en Ambato. Servicios, reserva de cita, diagnostico, ubicacion y testimonios."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <h1 class="brand">Taller El Mono</h1>
+        <nav>
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#reserva">Reserva de cita</a>
+          <a href="#diagnostico">Diagnostico</a>
+          <a href="#ubicacion">Ubicacion</a>
+          <a href="#horarios">Horarios</a>
+          <a href="#testimonios">Testimonios</a>
+          <a
+            href="https://wa.me/593995364041"
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp</a
+          >
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=P9WQ%2BW9Q%20Ambato"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Mapa</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero reveal">
+        <div class="container hero-content">
+          <div>
+            <p class="tag">Especialistas en motos</p>
+            <h2>Taller de Mecanica <span>El Mono</span></h2>
+            <p>
+              Mantenimiento, reparacion y diagnostico profesional para tu moto.
+              Atencion rapida, repuestos de calidad y servicio confiable en
+              Ambato.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="#reserva">Reservar cita</a>
+            </div>
+          </div>
+          <div class="logo-frame">
+            <img src="assets/logo-taller.png" alt="Logo Taller de Mecanica El Mono" />
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios" class="section reveal">
+        <div class="container">
+          <h3>Servicios</h3>
+          <div class="cards">
+            <article class="card">
+              <h4>Mantenimiento preventivo</h4>
+              <p>Cambio de aceite, revision de frenos, suspension y cadena.</p>
+            </article>
+            <article class="card">
+              <h4>Reparacion de motor</h4>
+              <p>Ajustes, cambio de piezas y solucion de fallas mecanicas.</p>
+            </article>
+            <article class="card">
+              <h4>Sistema electrico</h4>
+              <p>Revision de bateria, luces, arranque y cableado.</p>
+            </article>
+            <article class="card">
+              <h4>Frenos y llantas</h4>
+              <p>Alineacion, calibracion y reemplazo de componentes.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="reserva" class="section alt reveal">
+        <div class="container">
+          <h3>Reserva de cita</h3>
+          <p>
+            Agenda tu cita por telefono o dejandonos tus datos para
+            contactarte.
+          </p>
+          <form class="form" id="reserva-form">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+
+            <label for="telefono">Telefono</label>
+            <input
+              id="telefono"
+              name="telefono"
+              type="tel"
+              placeholder="+593..."
+              required
+            />
+
+            <label for="fecha">Fecha deseada</label>
+            <input id="fecha" name="fecha" type="date" required />
+
+            <label for="detalle">Detalle del servicio</label>
+            <textarea
+              id="detalle"
+              name="detalle"
+              rows="4"
+              placeholder="Cuéntanos qué necesita tu moto"
+            ></textarea>
+
+            <button type="submit" class="btn">Reservar por WhatsApp</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="diagnostico" class="section reveal">
+        <div class="container">
+          <h3>Diagnostico</h3>
+          <p>
+            Realizamos diagnostico completo de motor, sistema electrico,
+            transmision y frenos para detectar fallas con precision y darte una
+            solucion clara.
+          </p>
+        </div>
+      </section>
+
+      <section id="ubicacion" class="section alt reveal">
+        <div class="container">
+          <h3>Ubicacion</h3>
+          <div class="location-card">
+            <p class="location-label">Punto de atencion principal</p>
+            <p class="location-code">P9WQ+W9Q, Ambato</p>
+            <p class="location-note">
+              Atencion personalizada en un espacio comodo y seguro para tu moto.
+            </p>
+            <div class="location-actions">
+              <a
+                class="btn"
+                href="https://www.google.com/maps/search/?api=1&query=P9WQ%2BW9Q%20Ambato"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Abrir en Google Maps</a
+              >
+              <a
+                class="btn btn-outline"
+                href="https://wa.me/593995364041"
+                target="_blank"
+                rel="noopener noreferrer"
+                >WhatsApp</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="horarios" class="section reveal">
+        <div class="container">
+          <h3>Horarios de atencion</h3>
+          <ul class="schedule">
+            <li><span>Lunes a Viernes:</span> 08:00 - 18:00</li>
+            <li><span>Sabado:</span> 08:00 - 14:00</li>
+            <li><span>Domingo:</span> Cerrado</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="testimonios" class="section alt reveal">
+        <div class="container">
+          <h3>Testimonios de clientes</h3>
+          <div class="cards">
+            <article class="card">
+              <p>
+                "Excelente servicio. Me entregaron la moto el mismo dia y en
+                perfectas condiciones."
+              </p>
+              <h4>- Carlos M.</h4>
+            </article>
+            <article class="card">
+              <p>
+                "Muy recomendados, explican todo el diagnostico y son muy
+                honestos con el precio."
+              </p>
+              <h4>- Andrea P.</h4>
+            </article>
+            <article class="card">
+              <p>
+                "El mejor taller de Ambato para motos. Rapidos, limpios y muy
+                profesionales."
+              </p>
+              <h4>- Jose R.</h4>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p><strong>Taller de Mecanica El Mono</strong></p>
+        <p>
+          Ubicacion:
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=P9WQ%2BW9Q%20Ambato"
+            target="_blank"
+            rel="noopener noreferrer"
+            >P9WQ+W9Q, Ambato</a
+          >
+        </p>
+        <p>
+          Escríbenos por WhatsApp:
+          <a href="https://wa.me/593995364041" target="_blank" rel="noopener noreferrer"
+            >Abrir WhatsApp</a
+          >
+        </p>
+      </div>
+    </footer>
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/593995364041"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Abrir WhatsApp del taller"
+      >WhatsApp</a
+    >
+    <script>
+      const formReserva = document.getElementById("reserva-form");
+
+      formReserva.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const nombre = document.getElementById("nombre").value.trim();
+        const telefono = document.getElementById("telefono").value.trim();
+        const fecha = document.getElementById("fecha").value;
+        const detalle = document.getElementById("detalle").value.trim();
+
+        const mensaje = `Hola Taller El Mono, quiero reservar una cita.%0A%0A*Nombre:* ${encodeURIComponent(
+          nombre
+        )}%0A*Telefono:* ${encodeURIComponent(
+          telefono
+        )}%0A*Fecha deseada:* ${encodeURIComponent(
+          fecha
+        )}%0A*Detalle:* ${encodeURIComponent(detalle || "Sin detalle")}`;
+
+        window.open(`https://wa.me/593995364041?text=${mensaje}`, "_blank");
+      });
+
+      const revealElements = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+
+      revealElements.forEach((elemento) => observer.observe(elemento));
+    </script>
+  </body>
+</html>
